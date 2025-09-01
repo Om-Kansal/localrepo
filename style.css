@@ -1,0 +1,167 @@
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.logo {
+    height: 58.1125px;
+    margin: 5px 295px 5px 5px;
+}
+
+.search {
+    width: 80px;
+}
+
+.item {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+}
+
+main{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.middle{
+    display: flex;
+    width: 960px;
+    justify-content: end;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.head{
+    display: flex;
+    align-items: baseline
+}
+h1{
+    font-size: 48px;
+    font-weight: lighter;
+    font-family: "Segoe UI";
+    font-weight: 350;
+}
+
+.orange{
+    width: 112px;
+    height: 35px;
+    padding-left: 25px;
+}
+
+.middle_head3{
+    font-family: "Segoe UI";
+    font-size: 24px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.middle_button{
+   
+    padding: 10px;
+    border-radius: 7px;
+    margin: 41px;
+    background-color: rgb(0, 182, 209);
+    color: white;
+    cursor: pointer;
+}
+
+.icon_div{
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.larger{
+    font-family: "Segoe UI";
+    font-size: 24px;
+    margin-right: 10px;
+}
+.smaller{
+    font-family: "Segoe UI";
+    padding-top: 7px;
+}
+
+.grid {
+    display: flex;         
+    justify-content: center;
+}
+
+.container {
+    width: 960px;
+
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(3, 1fr);
+
+
+}
+
+.box {
+    display: flex;
+    padding-top: 5px;
+    align-items: center;
+    flex-direction: column;
+    /*flex-wrap: wrap;
+    max-width: 100%;*/
+
+    background-color: rgb(0 0 0 / 6%);
+    border-radius: 8px;
+    padding-bottom: 30px;
+}
+
+h3 {
+    margin-bottom: 5px;
+    font-family: "Segoe UI";
+    font-size: 20px;
+    font-weight: 400;
+
+}
+
+h4 {
+    font-family: "Segoe UI";
+    font-size: 12px;
+    margin: 2px;
+    padding-top: 8px;
+    padding-bottom: 22px;
+    font-weight: lighter;
+    font-weight: 500;
+}
+
+.code {
+    font-family: "Segoe UI";
+    font-size: 10px;
+    max-width: 80%;
+    overflow-wrap: anywhere;
+    text-align: center;
+    font-size: xx-small;
+}
+
+.button {
+
+    border-radius: 8px;
+    padding: 5px;
+    background-color: #5cb85c;
+    color: white;
+    cursor: pointer;
+}
+
+.hash {
+    font-family: "Segoe UI";
+    font-size: 10px;
+    margin: 5px;
+    font-size: small;
+    padding: 5px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+@media (max-width: 425px) {
+    .container{
+        grid-template-columns: 1fr;
+    }
+}
